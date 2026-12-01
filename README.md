@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MrDINO01/Auralis-Downloads/main/banner.png" alt="Auralis" width="100%">
-
 # Auralis
 
 **Native YouTube Music for the desktop.** Rust, `egui`, `rodio`. No Electron, no embedded browser player.
